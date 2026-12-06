@@ -1,0 +1,19 @@
+# game-tenant-key-offboarding-java
+
+> A Java ADR example for one scoped game tenant key and its owned player account.
+
+## What this repository proves
+
+User outcome: Shows one scoped key owning a tenant backend and its player account.
+Use case: game tenant access
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: account.keys.create, account.keys.rotate, account.keys.revoke, auth.user.create
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/game/TenantAccessTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
